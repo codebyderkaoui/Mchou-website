@@ -48,7 +48,7 @@ export function HeroSection({ images }: HeroSectionProps) {
 
     const handleScroll = () => {
       const scrollY = window.scrollY;
-      const maxScroll = window.innerHeight * 4; // Total scroll height for the sequence
+      const maxScroll = window.innerHeight * 4; 
       const scrollPercent = Math.min(Math.max(scrollY / maxScroll, 0), 0.99);
       const newIndex = Math.floor(scrollPercent * images.length);
       
@@ -73,18 +73,18 @@ export function HeroSection({ images }: HeroSectionProps) {
       <div className="hero-sticky">
         <canvas ref={canvasRef} className="absolute inset-0 z-0" />
         
-        {/* Overlay Dark/Light Gradient for readability */}
-        <div className="absolute inset-0 z-10 bg-gradient-to-r from-background/60 via-transparent to-transparent pointer-events-none" />
+        {/* Overlay Night Violet Gradient for readability */}
+        <div className="absolute inset-0 z-10 bg-gradient-to-r from-background/80 via-background/20 to-transparent pointer-events-none" />
 
         {/* Content Overlay */}
-        <div className="relative z-20 h-full flex items-center px-6 md:px-20 max-w-5xl">
+        <div className="relative z-20 h-full flex items-center px-6 md:px-20 max-w-7xl">
           <div className="space-y-6 max-w-xl">
             <div className="space-y-2">
               <h2 className="text-primary font-body uppercase tracking-[0.4em] text-xs md:text-sm font-bold">
                 Gourmet Choux Pastry
               </h2>
               <h1 className="text-5xl md:text-8xl font-black font-headline tracking-tighter uppercase leading-none">
-                Signature <br /> Creations
+                Signature <br /> <span className="text-primary">Creations</span>
               </h1>
             </div>
             
@@ -94,7 +94,7 @@ export function HeroSection({ images }: HeroSectionProps) {
             </p>
 
             <div className="flex flex-wrap gap-4 pt-4">
-              <Button size="lg" variant="outline" className="rounded-full px-10 border-foreground hover:bg-foreground hover:text-background transition-all font-bold uppercase tracking-widest text-xs">
+              <Button size="lg" variant="outline" className="rounded-full px-10 border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all font-bold uppercase tracking-widest text-xs">
                 View Menu
               </Button>
               <Button size="lg" className="rounded-full px-10 bg-primary text-primary-foreground hover:bg-primary/90 transition-all font-bold uppercase tracking-widest text-xs" asChild>

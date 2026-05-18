@@ -26,8 +26,9 @@ export function LoadingScreen({ progress, onComplete }: LoadingScreenProps) {
   return (
     <div className="fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-background text-foreground transition-opacity duration-1000">
       <div className="mb-8 text-center">
-        <h1 className="text-4xl md:text-6xl font-black tracking-tighter mb-2 font-headline italic">
-          M CHOU
+        <h1 className="text-4xl md:text-6xl font-black tracking-tighter mb-2 font-headline italic uppercase">
+          <span className="text-white">M</span>
+          <span className="text-primary"> CHOU</span>
         </h1>
         <p className="text-sm tracking-[0.3em] uppercase opacity-60 font-body">
           Patisserie d'Excellence

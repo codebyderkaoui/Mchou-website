@@ -9,11 +9,14 @@ export function Footer() {
   };
 
   return (
-    <footer className="bg-background py-20 px-6 relative z-30 border-t">
+    <footer className="bg-background py-20 px-6 relative z-30 border-t border-border/20">
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col md:flex-row justify-between items-center gap-12 mb-16">
           <div className="text-center md:text-left">
-            <h2 className="text-4xl font-headline font-black mb-4">M CHOU</h2>
+            <h2 className="text-4xl font-headline font-black mb-4 uppercase">
+              <span className="text-white">M</span>
+              <span className="text-primary"> CHOU</span>
+            </h2>
             <p className="text-foreground/40 max-w-sm font-body">
               Crafting luxury dessert experiences since 2018. From our hands to your heart.
             </p>
@@ -31,19 +34,19 @@ export function Footer() {
           </div>
 
           <div className="flex gap-6">
-            <Button variant="ghost" size="icon" className="rounded-full bg-secondary">
+            <Button variant="ghost" size="icon" className="rounded-full bg-card hover:text-primary">
               <Instagram className="h-5 w-5" />
             </Button>
-            <Button variant="ghost" size="icon" className="rounded-full bg-secondary">
+            <Button variant="ghost" size="icon" className="rounded-full bg-card hover:text-primary">
               <Facebook className="h-5 w-5" />
             </Button>
-            <Button variant="ghost" size="icon" className="rounded-full bg-secondary">
+            <Button variant="ghost" size="icon" className="rounded-full bg-card hover:text-primary">
               <Twitter className="h-5 w-5" />
             </Button>
           </div>
         </div>
 
-        <div className="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-foreground/5 text-xs text-foreground/40 uppercase tracking-widest gap-8">
+        <div className="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-border/10 text-xs text-foreground/40 uppercase tracking-widest gap-8">
           <p>© 2024 M CHOU Patisserie. All rights reserved.</p>
           <div className="flex gap-8">
             <a href="#" className="hover:text-foreground">Privacy Policy</a>

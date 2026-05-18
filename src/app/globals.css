@@ -4,50 +4,52 @@
 
 @layer base {
   :root {
-    /* Light Mode: Cream / Off-white base */
-    --background: 45 30% 98%;
-    --foreground: 47 21% 10%;
-    --card: 45 30% 98%;
-    --card-foreground: 47 21% 10%;
-    --popover: 45 30% 98%;
-    --popover-foreground: 47 21% 10%;
-    --primary: 45 86% 65%; /* Golden Hazelnut #F2CC5A */
-    --primary-foreground: 47 21% 10%;
-    --secondary: 45 40% 90%;
-    --secondary-foreground: 47 21% 10%;
-    --muted: 45 30% 92%;
-    --muted-foreground: 47 10% 40%;
-    --accent: 15 71% 50%; /* Warm Chocolate #D95326 */
-    --accent-foreground: 45 30% 98%;
+    /* Primary Background: Deep Midnight Violet #1A0B2E */
+    --background: 265 61% 11%;
+    --foreground: 0 0% 100%;
+
+    /* Supporting Warmth: Soft Cream #FDF5E6 */
+    --secondary: 39 77% 95%;
+    --secondary-foreground: 265 61% 11%;
+
+    /* Accent Color: M Chou Bright Yellow #FFC800 */
+    --primary: 47 100% 50%;
+    --primary-foreground: 265 61% 11%;
+
+    --accent: 47 100% 50%;
+    --accent-foreground: 265 61% 11%;
+
+    --card: 265 61% 13%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 265 61% 11%;
+    --popover-foreground: 0 0% 100%;
+
+    --muted: 265 30% 20%;
+    --muted-foreground: 0 0% 80%;
+
     --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
-    --border: 45 20% 85%;
-    --input: 45 20% 85%;
-    --ring: 45 86% 65%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 265 30% 25%;
+    --input: 265 30% 25%;
+    --ring: 47 100% 50%;
     --radius: 0.75rem;
   }
 
+  /* We'll keep dark mode the same as root for this specific night-owl vibe */
   .dark {
-    /* Dark Mode: Charcoal Brown base */
-    --background: 47 21% 10%; /* #1F1C14 */
-    --foreground: 45 30% 95%;
-    --card: 47 21% 12%;
-    --card-foreground: 45 30% 95%;
-    --popover: 47 21% 10%;
-    --popover-foreground: 45 30% 95%;
-    --primary: 45 86% 65%; /* Golden Hazelnut #F2CC5A */
-    --primary-foreground: 47 21% 10%;
-    --secondary: 47 21% 18%;
-    --secondary-foreground: 45 30% 95%;
-    --muted: 47 21% 15%;
-    --muted-foreground: 45 10% 70%;
-    --accent: 15 71% 50%; /* Warm Chocolate #D95326 */
-    --accent-foreground: 45 30% 95%;
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
-    --border: 47 21% 20%;
-    --input: 47 21% 20%;
-    --ring: 45 86% 65%;
+    --background: 265 61% 11%;
+    --foreground: 0 0% 100%;
+    --primary: 47 100% 50%;
+    --primary-foreground: 265 61% 11%;
+    --secondary: 265 30% 18%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 47 100% 50%;
+    --accent-foreground: 265 61% 11%;
+    --card: 265 61% 13%;
+    --card-foreground: 0 0% 100%;
+    --border: 265 30% 25%;
   }
 }
 
@@ -64,7 +66,7 @@
 }
 
 .parallax-container {
-  height: 500vh; /* Allow enough room to scroll for 240 frames */
+  height: 500vh;
 }
 
 .hero-sticky {

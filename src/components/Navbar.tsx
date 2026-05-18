@@ -11,7 +11,7 @@ export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
-    // Initial theme set
+    // Force the theme based on component state
     if (isDark) {
       document.documentElement.classList.add("dark");
     } else {
@@ -50,12 +50,13 @@ export function Navbar() {
     <nav
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300 px-6 py-4 flex items-center justify-between",
-        scrolled ? "bg-background/80 backdrop-blur-md border-b py-3" : "bg-transparent"
+        scrolled ? "bg-background/90 backdrop-blur-md border-b py-3" : "bg-transparent"
       )}
     >
       <div className="flex items-center gap-2">
-        <a href="#hero" className="font-headline font-black text-2xl tracking-tighter">
-          M CHOU
+        <a href="#hero" className="font-headline font-black text-2xl tracking-tighter uppercase">
+          <span className="text-white">M</span>
+          <span className="text-primary"> CHOU</span>
         </a>
       </div>
 
@@ -68,7 +69,7 @@ export function Navbar() {
               "text-sm uppercase tracking-widest transition-colors font-body",
               activeSection === link.id
                 ? "text-primary font-bold"
-                : "text-foreground/60 hover:text-foreground"
+                : "text-foreground/70 hover:text-primary"
             )}
           >
             {link.name}
@@ -81,7 +82,7 @@ export function Navbar() {
           variant="ghost"
           size="icon"
           onClick={toggleTheme}
-          className="rounded-full"
+          className="rounded-full text-foreground/70 hover:text-primary"
         >
           {isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
         </Button>

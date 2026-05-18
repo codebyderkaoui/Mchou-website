@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import { Card, CardContent } from "@/components/ui/card";
 
 export function SweetStory() {
   return (
@@ -20,10 +19,10 @@ export function SweetStory() {
         <div className="space-y-8">
           <div>
             <h2 className="text-primary font-body uppercase tracking-[0.3em] text-sm mb-4">Sweet Story</h2>
-            <h3 className="text-4xl md:text-6xl font-headline font-black leading-tight">From a Mobile Cart <br />to a Culinary Icon</h3>
+            <h3 className="text-4xl md:text-6xl font-headline font-black leading-tight text-secondary-foreground">From a Mobile Cart <br />to a Culinary Icon</h3>
           </div>
           
-          <div className="space-y-6 text-foreground/70 text-lg leading-relaxed font-body">
+          <div className="space-y-6 text-secondary-foreground/70 text-lg leading-relaxed font-body">
             <p>
               M Chou began as a dream on wheels—a vintage-inspired mobile cart serving the most decadent choux pastries at sunrise markets. Our philosophy was simple: perfection in every small batch.
             </p>
@@ -34,11 +33,11 @@ export function SweetStory() {
             <div className="grid grid-cols-2 gap-8 pt-6">
               <div>
                 <span className="block text-3xl font-headline font-black text-primary">100%</span>
-                <span className="text-xs uppercase tracking-widest font-bold">Artisanal</span>
+                <span className="text-xs uppercase tracking-widest font-bold text-secondary-foreground/60">Artisanal</span>
               </div>
               <div>
                 <span className="block text-3xl font-headline font-black text-primary">Daily</span>
-                <span className="text-xs uppercase tracking-widest font-bold">Freshly Baked</span>
+                <span className="text-xs uppercase tracking-widest font-bold text-secondary-foreground/60">Freshly Baked</span>
               </div>
             </div>
           </div>
