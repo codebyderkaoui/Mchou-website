@@ -43,3 +43,15 @@ next-env.d.ts
 # firebase
 firebase-debug.log
 firestore-debug.log
+
+# IDX / Firebase Project IDX editor
+.idx/
+.agents/
+
+# VS Code
+.vscode/
+
+# Misc leftovers
+.modified
+apphosting.yaml
+docs/

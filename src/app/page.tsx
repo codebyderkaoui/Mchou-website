@@ -9,7 +9,6 @@ import { SweetStory } from "@/components/SweetStory";
 import { Reviews } from "@/components/Reviews";
 import { ContactSection } from "@/components/ContactSection";
 import { Footer } from "@/components/Footer";
-import { AiDescriptionTool } from "@/components/AiDescriptionTool";
 
 const FRAME_COUNT = 240;
 const BASE_URL = "https://omqaodalyvzbrvckcumi.supabase.co/storage/v1/object/public/assets/mchou/choux_frame_";
@@ -57,7 +56,6 @@ export default function Home() {
           <Reviews />
           <ContactSection />
           <Footer />
-          <AiDescriptionTool />
         </div>
       )}
     </main>
