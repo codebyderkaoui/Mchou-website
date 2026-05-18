@@ -12,6 +12,7 @@ export default {
       fontFamily: {
         body: ['PT Sans', 'sans-serif'],
         headline: ['Playfair Display', 'serif'],
+        logo: ['Fredoka', 'sans-serif'],
         code: ['monospace'],
       },
       colors: {

@@ -13,9 +13,9 @@ export function Footer() {
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col md:flex-row justify-between items-center gap-12 mb-16">
           <div className="text-center md:text-left">
-            <h2 className="text-4xl font-headline font-black mb-4 uppercase">
-              <span className="text-white">M</span>
-              <span className="text-primary"> CHOU</span>
+            <h2 className="text-4xl font-logo tracking-tight leading-none mb-4">
+              <span className="text-white inline-block -rotate-12">M</span>
+              <span className="text-primary ml-1">Chou</span>
             </h2>
             <p className="text-foreground/40 max-w-sm font-body">
               Crafting luxury dessert experiences since 2018. From our hands to your heart.
@@ -47,7 +47,7 @@ export function Footer() {
         </div>
 
         <div className="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-border/10 text-xs text-foreground/40 uppercase tracking-widest gap-8">
-          <p>© 2024 M CHOU Patisserie. All rights reserved.</p>
+          <p>© 2024 M Chou Patisserie. All rights reserved.</p>
           <div className="flex gap-8">
             <a href="#" className="hover:text-foreground">Privacy Policy</a>
             <a href="#" className="hover:text-foreground">Terms of Service</a>

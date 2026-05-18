@@ -26,11 +26,11 @@ export function LoadingScreen({ progress, onComplete }: LoadingScreenProps) {
   return (
     <div className="fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-background text-foreground transition-opacity duration-1000">
       <div className="mb-8 text-center">
-        <h1 className="text-4xl md:text-6xl font-black tracking-tighter mb-2 font-headline italic uppercase">
-          <span className="text-white">M</span>
-          <span className="text-primary"> CHOU</span>
+        <h1 className="text-5xl md:text-7xl font-logo tracking-tight mb-4">
+          <span className="text-white inline-block -rotate-12">M</span>
+          <span className="text-primary ml-1">Chou</span>
         </h1>
-        <p className="text-sm tracking-[0.3em] uppercase opacity-60 font-body">
+        <p className="text-xs tracking-[0.4em] uppercase opacity-40 font-body">
           Patisserie d'Excellence
         </p>
       </div>
