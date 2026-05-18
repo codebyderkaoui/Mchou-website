@@ -54,9 +54,9 @@ export function Navbar() {
       )}
     >
       <div className="flex items-center gap-2">
-        <a href="#hero" className="font-logo text-3xl tracking-tight leading-none group">
-          <span className="text-white inline-block -rotate-12 transition-transform group-hover:-rotate-[20deg]">M</span>
-          <span className="text-primary ml-1">Chou</span>
+        <a href="#hero" className="font-logo text-3xl tracking-tight leading-none group flex items-center">
+          <span className="text-white inline-block -rotate-12 transition-transform group-hover:-rotate-[20deg] font-black">M</span>
+          <span className="text-primary ml-1 font-bold">Chou</span>
         </a>
       </div>
 

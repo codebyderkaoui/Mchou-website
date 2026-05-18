@@ -10,7 +10,7 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        body: ['PT Sans', 'sans-serif'],
+        body: ['Fredoka', 'sans-serif'],
         headline: ['Playfair Display', 'serif'],
         logo: ['Fredoka', 'sans-serif'],
         code: ['monospace'],
